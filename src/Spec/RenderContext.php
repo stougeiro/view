@@ -13,6 +13,7 @@
          */
         public const DATA_KEY = '__context';
 
+
         /** @var Closure(string): string Resolves a view identifier to a file path.
          */
         private Closure $resolver;

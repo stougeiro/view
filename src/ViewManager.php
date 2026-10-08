@@ -66,7 +66,6 @@
             );
 
             $context = $state->template();
-
             $path = $this->resolveAlias($view);
             $visited = [$path => $view];
 
