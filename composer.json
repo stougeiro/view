@@ -39,7 +39,7 @@
     },
     "require": {
         "php": ">=8.2",
-        "stougeiro/view-contract": "^1.0"
+        "stougeiro/view-contract": "^2.0"
     },
     "autoload-dev": {
         "psr-4": {

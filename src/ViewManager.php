@@ -2,8 +2,9 @@
 
     namespace STDW\View;
 
-    use STDW\Contract\View\AliasAwareInterface;
+    use STDW\Contract\View\AliasManagerInterface;
     use STDW\Contract\View\ViewEngineInterface;
+    use STDW\Contract\View\ViewManagerInterface;
     use STDW\View\Exception\ViewConfigException;
     use STDW\View\Exception\ViewIdentifierException;
     use STDW\View\Exception\ViewNotFoundException;
@@ -13,7 +14,7 @@
     use STDW\View\Spec\TemplateContext;
 
 
-    class ViewManager implements AliasAwareInterface
+    class ViewManager implements ViewManagerInterface, AliasManagerInterface
     {
         use AliasTrait;
 

@@ -10,7 +10,7 @@ A light, engine-agnostic view layer for PHP. It resolves view identifiers (dot n
 ## ✨ Features
 
 - **Contract-Driven**  
-  Implements `ViewEngineInterface`, `ViewManagerInterface`, and `AliasAwareInterface` from `stougeiro/view-contract`, keeping your application decoupled from the rendering implementation.
+  Implements `ViewManagerInterface` and `AliasManagerInterface` from `stougeiro/view-contract`, rendering through any `ViewEngineInterface` implementation — keeping your application decoupled from the rendering implementation.
 
 - **Swappable Engines**  
   `PhpEngine` is a zero-dependency default. Replace it with any `ViewEngineInterface` implementation — the manager does not care how views are compiled or rendered.
