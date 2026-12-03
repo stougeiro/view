@@ -1,4 +1,4 @@
-<?php
+<?php declare(strict_types=1);
 
 use STDW\View\ViewConfig;
 use STDW\View\ViewManager;

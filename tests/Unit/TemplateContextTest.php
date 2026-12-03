@@ -1,4 +1,4 @@
-<?php
+<?php declare(strict_types=1);
 
 use STDW\View\Spec\RenderContext;
 use STDW\View\Spec\TemplateContext;

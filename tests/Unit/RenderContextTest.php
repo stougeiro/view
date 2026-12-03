@@ -1,4 +1,4 @@
-<?php
+<?php declare(strict_types=1);
 
 use STDW\View\Exception\ViewRenderException;
 use STDW\View\Spec\RenderContext;
