@@ -38,8 +38,8 @@
         }
     },
     "require": {
-        "php": ">=8.2",
-        "stougeiro/view-contract": "^2.0"
+        "php": "^8.3",
+        "stougeiro/view-contract": "^0.1"
     },
     "autoload-dev": {
         "psr-4": {
@@ -51,9 +51,10 @@
         "pestphp/pest": "^3.8"
     },
     "scripts": {
-        "stan": "vendor/bin/phpstan",
-        "pest": "vendor/bin/pest",
-        "perf": "vendor/bin/pest --testsuite=Performance"
+        "stan": "@php vendor/bin/phpstan analyse -c phpstan.neon",
+        "test": "@php vendor/bin/pest --testsuite='Test Suite'",
+        "test:coverage": "@php -d pcov.enabled=1 vendor/bin/pest --testsuite='Test Suite' --coverage --min=80",
+        "test:perf": "@php -d pcov.enabled=0 -d xdebug.mode=off vendor/bin/pest --testsuite=Performance"
     },
     "config": {
         "allow-plugins": {
