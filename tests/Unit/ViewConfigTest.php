@@ -1,4 +1,4 @@
-<?php
+<?php declare(strict_types=1);
 
 use STDW\View\Exception\ViewConfigException;
 use STDW\View\ViewConfig;
@@ -88,3 +88,8 @@ it('throws on an empty alias path', function () {
 it('throws on a non-string alias path', function () {
     new ViewConfig(['storage' => '/views', 'aliases' => ['admin' => 123]]);
 })->throws(ViewConfigException::class, 'path must be a non-empty string.');
+
+it('throws when aliases is not an array', function (mixed $aliases) {
+    new ViewConfig(['storage' => '/views', 'aliases' => $aliases]);
+})->with([123, 'admin', null, new stdClass()])
+    ->throws(ViewConfigException::class, '"aliases" must be an array.');
